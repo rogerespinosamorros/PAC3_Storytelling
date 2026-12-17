@@ -1,0 +1,22 @@
+
+# Datos originales y modificados
+data/
+*.csv
+*.parquet
+
+# Entornos Python
+.venv/
+venv/
+env/
+
+# Caché Python
+__pycache__/
+*.py[cod]
+
+# Configuración local
+.env
+.vscode/
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
