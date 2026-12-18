@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Una anàlisi visual de les cancel·lacions en les reserves hoteleres entre 2015 i 2017.">
+
+    <title>Les cancel·lacions hoteleres | Anàlisi de dades</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <a href="#" class="logo">HOTEL BOOKING · DATA STORY</a>
+
+        <nav>
+            <a href="#origen">Origen</a>
+            <a href="#hotel">Tipus d'hotel</a>
+            <a href="#conclusions">Conclusions</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero">
+            <p class="eyebrow">ANÀLISI DE DADES · 2015–2017</p>
+
+            <h1>
+                Les cancel·lacions<br>
+                <span>hotel·leres</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                Què ens expliquen les dades sobre les reserves
+                i els factors associats a la seva cancel·lació?
+            </p>
+
+            <div class="hero-meta">
+                <span>117.395 reserves analitzades</span>
+                <span>2 tipus d'hotel</span>
+            </div>
+        </section>
+
+
+        <!-- INTRODUCCIÓ -->
+        <section class="introduction">
+            <p class="section-number">01 — CONTEXT</p>
+
+            <h2>Entendre les cancel·lacions</h2>
+
+            <p>
+                Les cancel·lacions formen part de la dinàmica de les
+                reserves hoteleres. Però, presenten totes les reserves
+                el mateix comportament?
+            </p>
+
+            <p>
+                A partir del conjunt de dades Hotel Booking Demand,
+                analitzem les reserves de dos establiments hotelers
+                entre els anys 2015 i 2017 per identificar diferències
+                en les taxes de cancel·lació segons l'origen del client
+                i el tipus d'hotel.
+            </p>
+        </section>
+
+
+        <!-- TROBALLA 1 -->
+        <section class="finding" id="origen">
+
+            <p class="section-number">02 — PRIMERA TROBALLA</p>
+
+            <h2>El país d'origen està associat a diferències importants</h2>
+
+            <p class="finding-description">
+                Les reserves amb origen a Portugal presenten una taxa
+                de cancel·lació notablement superior a les reserves
+                de clients amb origen internacional.
+            </p>
+
+            <div class="highlight-stat">
+                <span class="stat-number">58,1%</span>
+                <div class="stat-content">
+                    <span class="stat-label">
+                        Taxa de cancel·lació
+                    </span>
+                    <p>
+                        En les reserves amb origen a Portugal.
+                        Davant del 23,8% de les reserves amb origen internacional.
+                    </p>
+                </div>
+            </div>
+
+            <figure class="chart">
+                <img src="images/01_cancelaciones_origen.png"
+                    alt="Comparació de les taxes de cancel·lació segons el país d'origen.">
+                <figcaption>
+                    Taxa de cancel·lació segons el país d'origen.
+                </figcaption>
+            </figure>
+
+            <p class="interpretation">
+                La diferència entre els dos grups és de 34,34 punts
+                percentuals. Aquesta associació constitueix el primer
+                resultat destacat de l'anàlisi.
+            </p>
+
+        </section>
+
+
+        <!-- TROBALLA 2 -->
+        <section class="finding" id="hotel">
+
+            <p class="section-number">03 — SEGONA TROBALLA</p>
+
+            <h2>El tipus d'hotel també presenta diferències</h2>
+
+            <p class="finding-description">
+                Les reserves dels hotels de ciutat registren una taxa
+                de cancel·lació superior a les dels hotels de vacances.
+            </p>
+
+            <figure class="chart">
+                <img src="images/03_cancelaciones_tipo_hotel.png"
+                    alt="Comparació de les taxes de cancel·lació entre hotels de ciutat i hotels de vacances.">
+                <figcaption>
+                    Taxa de cancel·lació segons el tipus d'hotel.
+                </figcaption>
+            </figure>
+
+            <p class="interpretation">
+                La diferència entre els dos establiments és de
+                14,14 punts percentuals.
+            </p>
+
+        </section>
+
+
+        <!-- ANÀLISI COMPLEMENTÀRIA -->
+        <section class="complementary">
+
+            <p class="section-number">04 — UNA MIRADA MÉS PROFUNDA</p>
+
+            <h2>La diferència per origen es manté en tots dos hotels</h2>
+
+            <p class="finding-description">
+                Quan creuem el país d'origen amb el tipus d'hotel,
+                observem que les reserves amb origen a Portugal
+                continuen presentant taxes de cancel·lació superiors
+                en tots dos establiments.
+            </p>
+
+            <figure class="chart">
+                <img src="images/02_cancelaciones_origen_hotel.png"
+                    alt="Gràfic de punts connectats que compara les taxes de cancel·lació segons l'origen i el tipus d'hotel.">
+                <figcaption>
+                    Comparació conjunta del país d'origen i el tipus d'hotel.
+                </figcaption>
+            </figure>
+
+        </section>
+
+
+        <!-- CONCLUSIONS -->
+        <section class="conclusions" id="conclusions">
+
+            <p class="section-number">05 — CONCLUSIONS</p>
+
+            <h2>Dues variables associades a les cancel·lacions</h2>
+
+            <p>
+                L'anàlisi mostra diferències en les taxes de cancel·lació
+                tant segons el país d'origen com segons el tipus d'hotel.
+                El creuament de les dues variables permet observar que
+                la diferència per origen es manté en tots dos tipus
+                d'establiment.
+            </p>
+
+            <p>
+                Tanmateix, aquestes relacions són associacions
+                estadístiques i no permeten establir causalitat.
+                Altres variables, com l'antelació de la reserva,
+                el canal de distribució o el segment de mercat,
+                també podrien estar relacionades amb les cancel·lacions.
+            </p>
+
+        </section>
+
+
+        <!-- METODOLOGIA I FONTS -->
+        <section class="methodology">
+
+            <p class="section-number">06 — METODOLOGIA I FONTS</p>
+
+            <h2>Sobre les dades</h2>
+
+            <p>
+                L'anàlisi parteix del conjunt de dades Hotel Booking
+                Demand, publicat per Antonio, de Almeida i Nunes (2019).
+                Després del procés de neteja i filtratge s'han conservat
+                117.395 registres.
+            </p>
+
+            <p>
+                Les comparacions segons el país d'origen exclouen
+                467 reserves sense aquesta informació identificada.
+            </p>
+
+            <p class="source">
+                Antonio, N., de Almeida, A. i Nunes, L. (2019).
+                <a href="https://doi.org/10.1016/j.dib.2018.11.126" target="_blank" rel="noopener noreferrer">
+                    Hotel booking demand datasets
+                </a>.
+                Data in Brief, 22, 41–49.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>PROJECTE DE VISUALITZACIÓ DE DADES · PAC3</p>
+        <p>Hotel Booking Demand · 2015–2017</p>
+    </footer>
+
+</body>
+
+</html>
